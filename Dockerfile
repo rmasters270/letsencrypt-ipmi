@@ -13,7 +13,7 @@ RUN apk add --no-cache curl \
 
 
 # Runtime: lego
-FROM goacme/lego:v5.8.1
+FROM goacme/lego:v5.8.2
 
 COPY --from=supercronic /supercronic /usr/local/bin/supercronic
 
